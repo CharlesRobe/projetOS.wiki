@@ -38,3 +38,6 @@ minutes ;
 * Samedi matin, une course « sprint » de 100 km environ ;
 * Samedi après-midi, la séance de qualifications pour la course du dimanche, divisée en 3 parties, selon les mêmes modalités que pour un week-end classique ;
 * Dimanche après-midi la course en elle-même.
+
+### Tableau récapitulatif
+![image](https://github.com/user-attachments/assets/15a9f88e-5711-4b5f-bd0c-19f190f58343)
