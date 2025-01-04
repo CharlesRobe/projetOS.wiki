@@ -18,4 +18,11 @@ Un circuit de F1 est divisé en 3 secteurs (S1, S2, S3).
 
 Il y a 2 formats de week-end.
 
-Le week-end « classique » s’établit comme suit :
+Le week-end « classique » et le « spécial ».
+
+### Week-end classique
+* Vendredi matin, une séance d’essais libres d’1h (P1) ;
+* Vendredi après-midi, une séance d’essais libres d’1h (P2) ;
+* Samedi matin, une séance d’essais libres d’1h (P3) ;
+* Samedi après-midi, la séance de qualifications, divisée en 3 parties :
+    * test
