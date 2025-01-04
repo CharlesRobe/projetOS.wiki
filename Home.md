@@ -1,6 +1,6 @@
 # Projet Système TP Janvier 2025
 
-## Consignes et présentation
+## Contexte et présentation
 
 Le but du projet est de gérer un championnat de Formule 1.
 
@@ -31,3 +31,10 @@ Le week-end « classique » et le « spécial ».
 * Dimanche après-midi, la course en elle-même.
 
 ### Week-end spécial
+* Vendredi matin, une séance d’essais libres d’1h (P1) ;
+* Vendredi après-midi, une séance de qualifications pour le sprint (sprint
+shootout) suivant le format de qualifications habituel. Cependant les 3 sessions seront plus courtes : Q1 : 12 minutes, Q2 : 10 minutes, Q3 :  
+minutes ;
+* Samedi matin, une course « sprint » de 100 km environ ;
+* Samedi après-midi, la séance de qualifications pour la course du dimanche, divisée en 3 parties, selon les mêmes modalités que pour un week-end classique ;
+* Dimanche après-midi la course en elle-même.
